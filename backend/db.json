@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "3DwiPCHDKI8",
+      "username": "user",
+      "password": "user123",
+      "confirmPassword": "user123",
+      "email": "user@gmail.com",
+      "role": "user"
+    },
+    {
+      "id": "101",
+      "username": "Admin",
+      "password": "admin123",
+      "confirmPassword": "admin123",
+      "email": "admin@gmail.com",
+      "role": "admin"
+    }
+  ],
+  "course": [
+    {
+      "id": "101",
+      "c_name": "python full stack developer",
+      "c_duration": "3 months",
+      "c_tutor": "Tejas Sir",
+      "c_fee": "25000",
+      "c_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1280px-Python-logo-notext.svg.png",
+      "rating": "4.2"
+    },
+    {
+      "id": "103",
+      "c_name": "java full stack",
+      "c_duration": "3 months",
+      "c_tutor": "Pawan Sir",
+      "c_fee": 30000,
+      "c_image": "https://1000logos.net/wp-content/uploads/2020/09/Java-Logo.png",
+      "rating": 4.1
+    },
+    {
+      "id": "ivjsN6VKfyg",
+      "c_name": "React",
+      "c_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1280px-React-icon.svg.png",
+      "c_duration": "3m",
+      "c_fee": "25000",
+      "rating": "4.84",
+      "c_tutor": "Akshay"
+    },
+    {
+      "id": "YAUaZhJri7w",
+      "c_name": "SQL",
+      "c_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUN3409Xy8KSTRtvff6zPTXxDYrbanZiKZxw&s",
+      "c_duration": "1 month",
+      "c_fee": "15000",
+      "rating": "4.5",
+      "c_tutor": "Manoj "
+    }
+  ],
+  "cart": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
